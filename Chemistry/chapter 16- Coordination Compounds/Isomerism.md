@@ -77,7 +77,7 @@ Possible forms:
 ### 5.6 Coordination Isomerism
 
 Coordination isomerism occurs when ligands are exchanged between the complex cation and complex anion.
-
+ **both metals have to be different**
 Example:
 
 $[Co(NH_3)_6][Cr(CN)_6]$
